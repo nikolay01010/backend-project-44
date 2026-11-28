@@ -10,17 +10,17 @@
     "type": "git",
     "url": "git+https://github.com/death1333/backend-project-44.git"
   },
-  
   "license": "ISC",
   "author": "",
-  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "oxlint && oxfmt --check",
     "lint-fix": "oxfmt && oxlint --fix"
   },
+  "type": "module",
   "dependencies": {
+    "readline-sync": "^1.4.10",
     "tinypool": "^2.2.0"
   },
   "devDependencies": {
