@@ -46,3 +46,7 @@ cd backend-project-44
 - `make brain-games` - запуск игры
 
 - `make publish` - имитация публикации пакета в реестр npm 
+
+
+## Демонстрация игрового процесса (brain-even)
+https://asciinema.org/a/9f0IcO9TdpDnCD9M
