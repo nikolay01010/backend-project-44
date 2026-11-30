@@ -35,6 +35,7 @@ Your answer: `);
         return
     }
     
+    return
 }
 console.log(`Congratulations, ${name}!`)
 }
