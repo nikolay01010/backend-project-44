@@ -27,8 +27,10 @@ Your answer: `,
       console.log(`'yes' is the wrong answer ;(. The correct answer was 'no'.`);
       return;
     }
+    else {
     console.log("Let's try again");
     return;
+  }
   }
   console.log(`Congratulations, ${name}!`);
 };
