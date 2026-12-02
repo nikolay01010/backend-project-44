@@ -26,11 +26,10 @@ Your answer: `,
     } else if (randomNumber % 2 !== 0 && userResponse === "yes") {
       console.log(`'yes' is the wrong answer ;(. The correct answer was 'no'.`);
       return;
+    } else {
+      console.log("Let's try again");
+      return;
     }
-    else {
-    console.log("Let's try again");
-    return;
-  }
   }
   console.log(`Congratulations, ${name}!`);
 };
