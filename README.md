@@ -48,8 +48,10 @@ cd backend-project-44
 - `make publish` - имитация публикации пакета в реестр npm 
 
 
-## Демонстрация игрового процесса (brain-even)
-https://asciinema.org/a/9f0IcO9TdpDnCD9M
+## Демонстрация игровых процессов 
 
-## Демонстрация игрового процесса (brain-calc)
-https://asciinema.org/a/DEynbPAfD1RVqP9c
+# brain-even https://asciinema.org/a/9f0IcO9TdpDnCD9M
+
+# brain-calc https://asciinema.org/a/DEynbPAfD1RVqP9c
+
+# brain-gcd https://asciinema.org/a/FJ8nANQLwgQcRAZT
